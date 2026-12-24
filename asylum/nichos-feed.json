@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-24T03:04:13.424Z",
+  "niches": [
+    {
+      "id": "religion",
+      "name": "Religión: historias bíblicas y oración",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Personas de fe, 30 a 70 años. En Facebook comparte mucho; en YouTube busca oraciones e historias antes de dormir.",
+      "format": "Un solo subnicho por canal, repetido con variación real: (a) historia bíblica narrada como película corta, (b) oración guiada de mañana o noche, (c) explicación de un pasaje difícil. No mezcles los tres al inicio: el algoritmo y la audiencia necesitan saber qué eres.",
+      "hook": "Primeros 5 segundos con la tensión, no con saludos: «José fue vendido por sus propios hermanos. Lo que hizo después nadie lo esperaba». En oración: nombra el dolor exacto: «Si esta noche no puedes dormir por la preocupación, escucha esto». Nada de «hola hermanos, bienvenidos a mi canal».",
+      "duration": "YouTube largo: 12 a 25 minutos (suma horas). Reels/Shorts: 35 a 55 segundos con una sola idea y final que invita a comentar «Amén» solo si nace del contenido, sin pedirlo como truco.",
+      "frequency": "Lanzamiento: 1 largo diario los primeros 14 días o 4 por semana si la calidad baja; 2 cortos diarios recortados de tu propio largo con gancho nuevo.",
+      "titles": [
+        "La historia de {personaje} que casi nadie cuenta completa",
+        "{Versículo}: lo que realmente significa (y por qué te duele)",
+        "Oración de la noche para {dolor}: escúchala antes de dormir",
+        "{Personaje} lo perdió todo… y aun así no soltó a Dios"
+      ],
+      "thumbnail": "Un rostro con emoción clara o una escena (mar abierto, prisión, desierto), 3 palabras máximo en grande: «LO VENDIERON», «NO TE RINDAS». Contraste alto, sin collage de 6 imágenes ni texto pequeño.",
+      "errors": [
+        "Leer el pasaje tal cual sin historia ni tensión: eso es lo que hace todo el mundo y por eso no funciona.",
+        "Mezclar predicación, noticias, remedios y política en la misma página.",
+        "Miniaturas con 10 palabras y caras recortadas borrosas.",
+        "Copiar la narración y las imágenes de otro canal: contenido reutilizado, rechazo de monetización.",
+        "Prometer milagros o sanidades garantizadas: riesgo de política y de confianza.",
+        "Videos idénticos cambiando solo el nombre del personaje: contenido no auténtico."
+      ],
+      "plan7": "Días 1–7: elige subnicho y nombre claro. Publica 7 largos con los personajes más buscados (José, David, Ester, Daniel, Rut, Jonás, María) y 14 cortos. Fija un comentario con pregunta real en cada video.",
+      "plan14": "Días 8–14: mira qué personaje y qué gancho retuvo más. Haz 4 videos de esa línea y 3 de oración para el dolor más comentado. Cambia solo una cosa por video: título o miniatura, no todo.",
+      "plan30": "Días 15–30: serie fija con nombre propio (ej. «Historias que sanan»), playlist ordenada, 2 directos cortos de oración o lectura comentada si tu audiencia lo pide. Meta: 1.000 suscriptores y horas subiendo cada semana.",
+      "evidence": "En la semana del 14 al 21 de diciembre de 2026, religión apareció entre los temas en español con más videos atípicos (22 videos, duración típica 14 min). En inglés, Biblia y textos antiguos entraron en los nichos sin rostro que despegaron entre octubre y diciembre de 2026.",
+      "sources": [
+        "elftuber",
+        "returbe",
+        "narrayo",
+        "ytLive",
+        "oracionesAmor",
+        "bibliaDios"
+      ],
+      "subniches": [
+        "Historias bíblicas narradas",
+        "Oración de mañana y noche",
+        "Salmos comentados",
+        "Devocional para madres",
+        "Explicación de pasajes difíciles"
+      ],
+      "templates": [
+        "La historia de {tema} que casi nadie cuenta completa",
+        "{tema}: lo que la Biblia dice y casi nadie explica",
+        "Oración para {tema} antes de dormir",
+        "Cuando {tema}, Dios ya estaba trabajando",
+        "El error de {tema} que le costó todo"
+      ],
+      "live": "Dos formatos de directo que acumulan horas. Oración mañana o noche con peticiones en vivo: 1 a 2 horas diarias en horario fijo, saludo breve, lectura corta, reflexión propia, oración por temas que rotan (familia, salud, trabajo, duelo, gratitud) y lectura de peticiones del chat; vigilia semanal de 4 a 8 horas con bloques distintos. Salmos para dormir: noche de 8 a 10,5 horas con ciclos de 45 a 60 minutos de lectura pausada, oración breve propia entre salmos, versículo en pantalla y capítulos, 3 a 7 noches por semana rotando selección, orden y fondo. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Texto bíblico en Reina-Valera 1909, de dominio público; la RV1960 está protegida, no asumas leerla completa con fin comercial. Coste bajo-medio: guion diario corto y plantilla reutilizable con contenido nuevo cada vez.",
+      "risk": "Riesgo de contenido no auténtico medio en oración y medio-alto en salmos para dormir. Baja con reflexión original, temas rotativos, peticiones reales del chat y selección amplia de salmos. Lo que lo hunde: el mismo audio cambiando solo la fecha, los mismos tres salmos en bucle toda la noche y promesas de milagros o sanidad garantizada.",
+      "liveEvidence": "Canales de oración en español ya grandes: Oraciones amor a Jesús, 1,62 M de suscriptores, y Biblia de Dios, 431 mil (cifras públicas de diciembre de 2026). No prueban ingresos: prueban que la audiencia existe.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "nostalgia50",
+      "name": "Nostalgia y vida después de los 50",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Inglés primero, español después",
+      "velocity": 5,
+      "demand": 4,
+      "competition": 2,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 5,
+      "audience": "Mayores de 50 con tiempo para videos largos. Comenta, comparte y vuelve cada día si el tema le toca su vida.",
+      "format": "Documental narrado sin rostro: «Cómo era la escuela en los 70», «Cosas de tu casa que hoy valen dinero», «Lo que nadie te dice de jubilarte». Una época, un objeto o una decisión por video.",
+      "hook": "«Si creciste en los 70, hay 3 sonidos que todavía puedes escuchar en tu cabeza». Identidad primero, lista después.",
+      "duration": "15 a 28 minutos en YouTube. En Facebook, versión de 3 a 6 minutos o reel de 45 segundos con la parte más emotiva.",
+      "frequency": "4 a 5 largos por semana. La constancia diaria gana aquí porque la audiencia crea rutina.",
+      "titles": [
+        "{Objeto} de los años {década}: ¿te acuerdas de esto?",
+        "Lo que nadie te dice de {tema} después de los 60",
+        "{Lugar} en {década}: así era la vida antes",
+        "7 cosas de tu infancia que hoy ya no existen"
+      ],
+      "thumbnail": "Foto de época grande, un solo objeto protagonista y 2 o 3 palabras: «¿TE ACUERDAS?», «ANTES ERA ASÍ».",
+      "errors": [
+        "Usar fotos con derechos sin transformar ni comentar.",
+        "Hablarle al público mayor como si fuera niño.",
+        "Listas genéricas copiadas de internet sin memoria ni detalle concreto."
+      ],
+      "plan7": "7 videos: escuela, cocina de la abuela, trabajos de antes, precios de antes, música, barrio, electrodomésticos.",
+      "plan14": "Repite la década y el objeto con más comentarios; pide recuerdos en el comentario fijado y úsalos (con permiso) en el siguiente video.",
+      "plan30": "Serie por décadas y playlist «Así era antes». En Facebook, foto antigua diaria con pregunta: es el formato que más se comparte en este público.",
+      "evidence": "En 3.187 canales jóvenes en inglés, nostalgia escolar y laboral fue el tema de crecimiento más rápido a finales de 2026 (mediana de 25,6 suscriptores nuevos al día; 89% pasó de 1.000). Son datos de ese estudio, no una promesa.",
+      "sources": [
+        "vicut",
+        "vidcola"
+      ],
+      "subniches": [
+        "Escuela y trabajo en décadas pasadas",
+        "Objetos que ya no existen",
+        "Precios y sueldos de antes",
+        "Barrios y pueblos de antes"
+      ],
+      "templates": [
+        "{tema} en los años 70: así era de verdad",
+        "¿Te acuerdas de {tema}? Esto pasó con él",
+        "Lo que nadie te dice de {tema} después de los 60",
+        "7 cosas de {tema} que hoy ya no existen"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "historia",
+      "name": "Historia oscura y caída de marcas y lugares",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 4,
+      "demand": 5,
+      "competition": 3,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 5,
+      "audience": "Curiosos de 25 a 55 años. El video largo documental es el formato que más despega en canales nuevos.",
+      "format": "Documental narrado de un solo caso: una marca que cayó, un pueblo abandonado, una guerra poco contada, un barco hundido. Causa, giro y consecuencia, con fuentes.",
+      "hook": "«Esta marca vendía más que Coca-Cola en su país. En 18 meses desapareció». Número y caída en la primera frase.",
+      "duration": "14 a 24 minutos. Corto de 40 segundos con el dato más raro, enlazado al largo.",
+      "frequency": "3 largos por semana bien investigados vale más que 7 flojos. Este nicho castiga el error de datos.",
+      "titles": [
+        "La caída de {marca}: de dominar el país a desaparecer",
+        "{Lugar}: el pueblo que quedó vacío en una noche",
+        "La historia de {tema} que no te enseñaron en la escuela",
+        "{Empresa} ganó millones… y lo perdió todo por esto"
+      ],
+      "thumbnail": "Antes y después en dos mitades, un solo rostro o edificio, 3 palabras: «CAYÓ EN 18 MESES».",
+      "errors": [
+        "Contar Wikipedia en voz alta sin ángulo propio.",
+        "Fechas y cifras inventadas: un comentario te desmonta el canal.",
+        "Temas famosos saturados sin subnicho: «historia» no es nicho, «barcos hundidos en América Latina» sí."
+      ],
+      "plan7": "3 casos locales o regionales poco contados + 6 cortos. Publica en días fijos.",
+      "plan14": "El caso con mejor retención se convierte en serie de 3 partes.",
+      "plan30": "Playlist por región o época, mapa simple en pantalla y fuentes en la descripción: eso sube la confianza y la monetización.",
+      "evidence": "Historia fue el segundo tema en español con más videos atípicos en diciembre de 2026; en inglés, historia militar y antigua lideraron los despegues sin rostro de oct.–dic. 2026.",
+      "sources": [
+        "elftuber",
+        "returbe",
+        "glock"
+      ],
+      "subniches": [
+        "Caída de marcas",
+        "Pueblos y lugares abandonados",
+        "Historia militar poco contada",
+        "Desastres y accidentes documentados"
+      ],
+      "templates": [
+        "La caída de {tema}: así desapareció",
+        "{tema}: la historia que no te enseñaron",
+        "El día que {tema} lo cambió todo",
+        "{tema} ganó millones y lo perdió por esto"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "crimen",
+      "name": "Crimen real documentado",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 3,
+      "audience": "Audiencia fiel que ve casos completos de noche. Alta retención si el caso se cuenta como historia, no como noticia.",
+      "format": "Un caso por video con línea de tiempo clara: quién era la víctima, qué pasó, qué falló, cómo terminó. Fuentes oficiales y prensa seria, citadas.",
+      "hook": "«La cámara grabó al asesino entrando. Nadie lo vio hasta 9 años después». El detalle imposible primero.",
+      "duration": "16 a 30 minutos. En Facebook, resumen de 3 minutos con el giro, sin morbo gráfico.",
+      "frequency": "3 por semana. La investigación manda: un dato falso aquí destruye el canal.",
+      "titles": [
+        "El caso {nombre}: la pista que nadie vio en 9 años",
+        "{Lugar}: el crimen que la policía no pudo explicar",
+        "Desapareció en {año}. La verdad salió {años} después"
+      ],
+      "thumbnail": "Un lugar, una fecha, 3 palabras: «9 AÑOS DESPUÉS». Sin fotos de víctimas en miniatura.",
+      "errors": [
+        "Morbo y detalles gráficos: limita anuncios y espanta audiencia.",
+        "Acusar a personas vivas sin sentencia.",
+        "Copiar el guion de otro canal cambiando frases."
+      ],
+      "plan7": "3 casos cerrados con sentencia y fuentes claras. Nada de casos abiertos con sospechosos vivos.",
+      "plan14": "Serie por país o por tipo de pista (cámaras, ADN, testigos).",
+      "plan30": "Comunidad: encuesta del próximo caso y directo de preguntas con respeto a las víctimas.",
+      "evidence": "Casos de asesinato y crimen documental estuvieron entre los nichos sin rostro con más canales despegando a finales de 2026.",
+      "sources": [
+        "returbe",
+        "glock"
+      ],
+      "subniches": [
+        "Casos resueltos por una pista",
+        "Desapariciones con final conocido",
+        "Errores judiciales"
+      ],
+      "templates": [
+        "El caso {tema}: la pista que nadie vio",
+        "{tema}: lo que la policía no pudo explicar",
+        "Desapareció y la verdad salió años después: {tema}"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "misterios",
+      "name": "Misterios sin resolver y paranormal",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 3,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Ve de noche, comenta teorías y comparte en Facebook. Funciona en corto y en largo.",
+      "format": "Un misterio por video con lo que se sabe, lo que no cuadra y las teorías separadas de los hechos. Cierre con pregunta concreta.",
+      "hook": "«Tres personas entraron a esa casa. En la grabación solo salen dos».",
+      "duration": "12 a 22 minutos; reel de 45 segundos con la parte que no cuadra.",
+      "frequency": "4 por semana, alternando misterio real y leyenda local.",
+      "titles": [
+        "{Lugar}: lo que pasó esa noche no tiene explicación",
+        "El misterio de {tema} sigue sin resolverse",
+        "Grabaron {tema}… y nadie sabe qué es"
+      ],
+      "thumbnail": "Oscuro pero legible: una puerta, una luz, 3 palabras «SOLO SALEN DOS».",
+      "errors": [
+        "Presentar montajes como reales.",
+        "Gritos y sustos baratos en cada video.",
+        "Repetir el mismo caso famoso sin dato nuevo."
+      ],
+      "plan7": "7 misterios locales o poco contados, uno por día en corto y 3 en largo.",
+      "plan14": "El misterio con más teorías en comentarios se amplía a segunda parte con lo que aportó la audiencia.",
+      "plan30": "Serie fija semanal y mapa de casos por país.",
+      "evidence": "Misterios sin resolver y paranormal: 12 canales sin rostro despegaron entre oct. y dic. 2026, con mediana de vistas alta en ese estudio.",
+      "sources": [
+        "returbe",
+        "narrayo"
+      ],
+      "subniches": [
+        "Casas y lugares con historia",
+        "Desapariciones extrañas",
+        "Leyendas locales documentadas"
+      ],
+      "templates": [
+        "{tema}: lo que pasó esa noche no cuadra",
+        "El misterio de {tema} sigue abierto",
+        "Nadie sabe explicar {tema}"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "geografia",
+      "name": "Geografía, mapas y lugares baratos o abandonados",
+      "platforms": [
+        "YouTube"
+      ],
+      "lang": "Inglés y español",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 2,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 5,
+      "audience": "Gente que sueña con mudarse, retirarse barato o ver lugares raros del mapa. Guarda y comparte.",
+      "format": "Mapa en pantalla + datos concretos: precio, clima, qué hay, qué falta. «Pueblos de Europa que pagan por mudarte» solo con datos verificados y fecha.",
+      "hook": "«En este pueblo una casa cuesta menos que un carro usado. Hay una trampa».",
+      "duration": "14 a 22 minutos con mapa y fotos con licencia o propias.",
+      "frequency": "3 a 4 por semana; cada video un lugar o una comparación de 5 lugares.",
+      "titles": [
+        "{Lugar}: casas baratas y la trampa que nadie cuenta",
+        "5 pueblos de {país} donde vivir cuesta poco",
+        "El mapa de {tema} que nadie te enseña"
+      ],
+      "thumbnail": "Mapa simple con un punto rojo y precio grande solo si es real y con fuente.",
+      "errors": [
+        "Precios viejos o inventados.",
+        "Fotos de casas que no son del lugar.",
+        "Prometer visas o pagos sin verificar el programa."
+      ],
+      "plan7": "7 lugares con datos y fuente enlazada en descripción.",
+      "plan14": "Comparativa de los 3 lugares más guardados.",
+      "plan30": "Serie por país y tabla actualizada en la descripción.",
+      "evidence": "Geografía y mapas quedó entre los nichos de mayor oportunidad en el informe de oct. 2026; casas baratas en Europa y pueblos abandonados crecieron rápido en canales jóvenes.",
+      "sources": [
+        "tubemind",
+        "vicut"
+      ],
+      "subniches": [
+        "Pueblos abandonados",
+        "Retirarse barato",
+        "Mapas que explican el mundo"
+      ],
+      "templates": [
+        "{tema}: vivir aquí cuesta poco, pero hay una trampa",
+        "5 lugares de {tema} que casi nadie conoce",
+        "El mapa de {tema} explicado simple"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "salud50",
+      "name": "Salud y sueño después de los 50",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 4,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 3,
+      "cost": 1,
+      "safety": 2,
+      "audience": "Mayores de 50 que buscan dormir mejor, moverse sin dolor y entender su cuerpo. Comparte con familia.",
+      "format": "Explicación tranquila con fuentes médicas serias: hábitos, sueño, fuerza, equilibrio. Sin diagnósticos ni remedios milagro.",
+      "hook": "«Si te despiertas a las 3 de la mañana, no es solo la edad. Hay 3 causas comunes».",
+      "duration": "12 a 20 minutos; corto de 40 segundos con un hábito.",
+      "frequency": "4 por semana. Revisa cada afirmación antes de publicar.",
+      "titles": [
+        "Dormir después de los {edad}: 3 errores que te despiertan",
+        "{Hábito} a los 60: lo que dice la evidencia",
+        "Por qué te duele {zona} al levantarte (y qué ayuda)"
+      ],
+      "thumbnail": "Persona mayor activa, luz natural, 3 palabras «DORMIR MEJOR».",
+      "errors": [
+        "Prometer curar enfermedades.",
+        "Remedios sin evidencia presentados como cura.",
+        "Personaje de IA fingiendo ser médico."
+      ],
+      "plan7": "7 temas de sueño y energía con fuentes citadas.",
+      "plan14": "Responde las dudas reales de comentarios en video corto.",
+      "plan30": "Serie por tema (sueño, fuerza, memoria) y aviso claro de consultar al médico.",
+      "evidence": "Salud y bienestar quedó entre los nichos de alta oportunidad en oct. 2026; sueño después de los 50 creció rápido en canales jóvenes, aunque con mucha competencia.",
+      "sources": [
+        "tubemind",
+        "vicut"
+      ],
+      "subniches": [
+        "Sueño y descanso",
+        "Fuerza y equilibrio en casa",
+        "Memoria y hábitos"
+      ],
+      "templates": [
+        "{tema} después de los 60: lo que ayuda de verdad",
+        "3 errores con {tema} que te quitan energía",
+        "Por qué {tema} cambia con la edad"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "cocina",
+      "name": "Cocina casera y recetas de la abuela",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 2,
+      "cost": 2,
+      "safety": 5,
+      "audience": "En Facebook se guarda y se comparte como pocas cosas. Público familiar y mayoritario femenino de 30 a 65.",
+      "format": "Receta completa con manos, ingredientes con cantidades en pantalla y el truco de la abuela al final. Una receta, un video.",
+      "hook": "Primer plano del plato terminado: «Este arroz queda suelto con un truco de 10 segundos».",
+      "duration": "Facebook: 1 a 3 minutos. YouTube: 6 a 10 minutos con pasos claros. Reel de 35 segundos con el truco.",
+      "frequency": "1 diario en Facebook; en YouTube 4 por semana reutilizando tu propio material con edición distinta.",
+      "titles": [
+        "{Receta} como lo hacía mi abuela, paso a paso",
+        "El truco para que {receta} quede perfecta",
+        "{Receta} con 4 ingredientes y sin horno"
+      ],
+      "thumbnail": "Plato grande, vapor, 3 palabras «COMO LA ABUELA».",
+      "errors": [
+        "Cantidades que no se ven ni se dicen.",
+        "Música alta tapando la explicación.",
+        "Copiar recetas y videos ajenos."
+      ],
+      "plan7": "7 recetas básicas muy buscadas, grabadas en lote un solo día.",
+      "plan14": "La receta más guardada se hace en versión económica y versión fiesta.",
+      "plan30": "Serie semanal fija y álbum de fotos con la receta escrita: en Facebook la foto con texto también monetiza y se comparte.",
+      "evidence": "Cocina y planificación de comidas aparece entre los nichos fuertes de Facebook por su cultura de guardar y compartir.",
+      "sources": [
+        "vidcola",
+        "autoclip"
+      ],
+      "subniches": [
+        "Recetas dominicanas y latinas",
+        "Cocina económica",
+        "Postres sin horno"
+      ],
+      "templates": [
+        "{tema} como lo hacía mi abuela",
+        "El truco para que {tema} quede perfecto",
+        "{tema} con pocos ingredientes, paso a paso"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "hogar",
+      "name": "Hogar: orden, reparación y restauración",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 3,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 5,
+      "audience": "Dueños de casa de 35 a 65. En Facebook es de lo que mejor encaja; el antes y después retiene solo.",
+      "format": "Antes, proceso con pasos numerados y después. Restaurar un mueble, ordenar un cuarto, reparar algo común con herramientas baratas.",
+      "hook": "Muestra el después 2 segundos: «Este mueble iba para la basura». Luego el antes.",
+      "duration": "Facebook 2 a 5 minutos; YouTube 10 a 18 minutos con proceso completo.",
+      "frequency": "3 por semana; graba procesos reales, no montajes.",
+      "titles": [
+        "Restauré {objeto} que iban a botar",
+        "Ordena {espacio} en una tarde con este método",
+        "Repara {problema} sin llamar al técnico"
+      ],
+      "thumbnail": "Mitad antes, mitad después, sin texto o 2 palabras.",
+      "errors": [
+        "Saltar pasos clave del proceso.",
+        "Resultados que no se ven por mala luz.",
+        "Trucos peligrosos con electricidad o químicos."
+      ],
+      "plan7": "3 antes/después completos y 6 cortos de trucos de 30 segundos.",
+      "plan14": "La reparación más comentada se repite con otro objeto.",
+      "plan30": "Serie por espacio de la casa y lista de herramientas baratas en descripción.",
+      "evidence": "Mejoras del hogar y DIY encabezan el encaje de categoría en Facebook; ordenar y reducir la casa creció muy rápido en canales jóvenes de YouTube.",
+      "sources": [
+        "vidcola",
+        "vicut"
+      ],
+      "subniches": [
+        "Restauración de muebles",
+        "Orden y espacio pequeño",
+        "Reparaciones comunes"
+      ],
+      "templates": [
+        "Restauré {tema} que iban a botar",
+        "Ordena {tema} con este método simple",
+        "Repara {tema} paso a paso"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "animales",
+      "name": "Animales: rescates y vida salvaje",
+      "platforms": [
+        "Facebook",
+        "YouTube",
+        "TikTok"
+      ],
+      "lang": "Sin idioma o español",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 3,
+      "cost": 3,
+      "safety": 3,
+      "audience": "Todo el mundo. Es el contenido que más viaja entre países porque no necesita idioma.",
+      "format": "Historia completa con material propio o con licencia: rescate, recuperación y final. En naturaleza, un animal y un comportamiento raro explicado.",
+      "hook": "El momento de tensión o ternura en el segundo 1, sin introducción.",
+      "duration": "Reels 30 a 50 segundos; YouTube largo 10 a 18 minutos con la historia completa.",
+      "frequency": "Diario en corto si el material es tuyo; largo 2 por semana.",
+      "titles": [
+        "Rescataron a {animal} y mira cómo terminó",
+        "{Animal} hace algo que casi nadie ha grabado",
+        "La transformación de {animal} en 30 días"
+      ],
+      "thumbnail": "Ojos del animal en primer plano, sin texto.",
+      "errors": [
+        "Repostear rescates ajenos: es el camino más rápido al rechazo por reutilizado.",
+        "Forzar situaciones peligrosas para grabar.",
+        "Finales tristes sin aviso cuando el público espera rescate."
+      ],
+      "plan7": "Solo material propio o licenciado: 7 cortos con historia completa en cada uno.",
+      "plan14": "Serie con el animal que más seguidores trajo.",
+      "plan30": "Directo tranquilo o video de seguimiento: la audiencia vuelve por el animal, no por ti.",
+      "evidence": "Naturaleza y animales quedó entre los nichos de mayor oportunidad en el informe de oct. 2026, con muchos canales jóvenes ya con video atípico.",
+      "sources": [
+        "tubemind"
+      ],
+      "subniches": [
+        "Rescates con seguimiento",
+        "Comportamiento animal raro",
+        "Mascotas y cuidado"
+      ],
+      "templates": [
+        "La historia de {tema} hasta el final",
+        "{tema} hace algo que casi nadie graba",
+        "Así cambió {tema} en 30 días"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "ia",
+      "name": "IA y herramientas: tutoriales en pantalla",
+      "platforms": [
+        "YouTube",
+        "TikTok"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Creadores, estudiantes y pequeños negocios que quieren resolver algo hoy. Busca en YouTube como en Google.",
+      "format": "Pantalla grabada resolviendo una tarea real de principio a fin: «haz tu logo», «edita tu video», «automatiza tus mensajes». Resultado primero, pasos después.",
+      "hook": "«Esto me tomaba 2 horas. Con esta herramienta gratuita, 4 minutos». Muestra el resultado en pantalla.",
+      "duration": "6 a 12 minutos; corto de 40 segundos con el paso clave.",
+      "frequency": "4 por semana; cada herramienta nueva es una oportunidad de búsqueda.",
+      "titles": [
+        "{Herramienta} gratis: haz {tarea} en minutos",
+        "La IA que hace {tarea} mejor que {alternativa}",
+        "{Tarea} con IA paso a paso, sin pagar"
+      ],
+      "thumbnail": "Resultado final grande y nombre de la herramienta en 2 palabras.",
+      "errors": [
+        "Leer la página de la herramienta sin probarla.",
+        "Tutoriales que quedan viejos sin avisar la fecha.",
+        "Prometer ingresos con la herramienta."
+      ],
+      "plan7": "7 tareas reales de creadores con herramientas gratuitas.",
+      "plan14": "Compara las 2 herramientas más pedidas en comentarios.",
+      "plan30": "Playlist por tarea y actualización de los videos que la herramienta cambió.",
+      "evidence": "Inteligencia artificial fue el tema en español con mayor mediana de vistas entre los videos atípicos de dic. 2026; historias de IA y tecnología también despegaron en inglés.",
+      "sources": [
+        "elftuber",
+        "returbe"
+      ],
+      "subniches": [
+        "IA para creadores de video",
+        "IA para negocios pequeños",
+        "Automatización sin código"
+      ],
+      "templates": [
+        "{tema} gratis y paso a paso",
+        "Haz {tema} con IA en minutos",
+        "La herramienta de IA para {tema} que sí funciona"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "finanzas",
+      "name": "Finanzas personales simples",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 3,
+      "demand": 5,
+      "competition": 5,
+      "difficulty": 3,
+      "cost": 1,
+      "safety": 2,
+      "audience": "Gente que quiere salir de deudas y organizarse. Paga bien por vista, pero la competencia y el cuidado legal son altos.",
+      "format": "Educación general con números claros: presupuesto, deuda, fondo de emergencia, retiro. Ejemplos con cifras redondas y aviso de que no es asesoría personal.",
+      "hook": "«Si ganas 30.000 al mes, este orden de pagos te saca de la tarjeta en un año».",
+      "duration": "10 a 16 minutos con tabla simple en pantalla.",
+      "frequency": "3 por semana. Cada cifra revisada dos veces.",
+      "titles": [
+        "Sal de {deuda} con este orden de pagos",
+        "El presupuesto simple para ganar {cantidad}",
+        "{Error} que te deja sin dinero cada mes"
+      ],
+      "thumbnail": "Una cifra grande real del ejemplo y 2 palabras: «SIN TARJETA».",
+      "errors": [
+        "Consejos de inversión personalizados.",
+        "Prometer ganancias.",
+        "Personaje de IA fingiendo ser asesor financiero."
+      ],
+      "plan7": "7 temas base: presupuesto, tarjeta, fondo, gastos hormiga, ahorro, deuda, retiro.",
+      "plan14": "Calculadora simple en descripción y respuestas a dudas generales.",
+      "plan30": "Serie por nivel de ingreso, siempre educación general.",
+      "evidence": "Finanzas de retiro creció en canales jóvenes, pero más lento por la saturación; es nicho de paciencia y confianza, no de explosión.",
+      "sources": [
+        "vicut",
+        "vidcola"
+      ],
+      "subniches": [
+        "Salir de deudas",
+        "Presupuesto familiar",
+        "Retiro explicado simple"
+      ],
+      "templates": [
+        "Sal de {tema} con este orden simple",
+        "El error con {tema} que te deja sin dinero",
+        "{tema} explicado con números claros"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "deportes",
+      "name": "Historias de deportes",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 3,
+      "audience": "Aficionados que reviven partidos, caídas y regresos. En español es de lo más fuerte en video largo.",
+      "format": "Documental narrado de una historia: el jugador que cayó, el partido imposible, la rivalidad. Sin imágenes de partidos con derechos: fotos de prensa con licencia, gráficos y narración propia.",
+      "hook": "«En el minuto 89 todo estaba perdido. Lo que pasó después no tiene lógica».",
+      "duration": "12 a 20 minutos; corto con el dato que nadie recuerda.",
+      "frequency": "3 por semana, atado a fechas y aniversarios deportivos.",
+      "titles": [
+        "{Jugador}: de estrella a desaparecer en un año",
+        "El partido de {equipo} que nadie puede explicar",
+        "La rivalidad de {tema} contada completa"
+      ],
+      "thumbnail": "Un rostro o estadio, año grande, 3 palabras.",
+      "errors": [
+        "Usar video de partidos: reclamos y reutilizado.",
+        "Datos de memoria sin verificar.",
+        "Solo noticias del día: eso envejece en horas."
+      ],
+      "plan7": "3 historias atemporales de tu deporte y país.",
+      "plan14": "Aniversario o fecha cercana con historia preparada.",
+      "plan30": "Serie por época o por equipo.",
+      "evidence": "Deportes fue el tema en español con más videos atípicos en la semana revisada de diciembre de 2026 (48 videos).",
+      "sources": [
+        "elftuber"
+      ],
+      "subniches": [
+        "Caídas y regresos de jugadores",
+        "Partidos imposibles",
+        "Rivalidades históricas"
+      ],
+      "templates": [
+        "{tema}: de estrella a desaparecer",
+        "El partido de {tema} que nadie explica",
+        "La historia completa de {tema}"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "curiosidades",
+      "name": "Curiosidades y listas documentales",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 3,
+      "demand": 4,
+      "competition": 5,
+      "difficulty": 1,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Ve por aburrimiento y se queda si cada punto sube la apuesta. Fácil de producir, difícil de diferenciar.",
+      "format": "Lista con orden creciente: el punto más fuerte al final, anunciado al inicio. Cada punto con dato verificado y visual distinto.",
+      "hook": "«El número 1 de esta lista está prohibido en 12 países».",
+      "duration": "10 a 16 minutos; corto con un solo punto.",
+      "frequency": "4 por semana solo si cada lista tiene ángulo propio.",
+      "titles": [
+        "7 {tema} que parecen mentira y son reales",
+        "{Tema} prohibidos en otros países",
+        "Lo que no sabías de {tema}"
+      ],
+      "thumbnail": "El objeto más raro de la lista, número grande.",
+      "errors": [
+        "Listas copiadas de otros canales con el mismo orden.",
+        "Datos falsos de páginas de curiosidades.",
+        "Voz y plantilla idénticas en todos los videos."
+      ],
+      "plan7": "7 listas de un solo tema madre (cuerpo, países, inventos).",
+      "plan14": "La lista con mejor retención marca el tema madre del mes.",
+      "plan30": "Serie con nombre y orden que la audiencia ya reconoce.",
+      "evidence": "Curiosidades apareció en los temas en español con videos atípicos, pero con mediana de vistas menor que historia o IA: sirve, no explota solo.",
+      "sources": [
+        "elftuber",
+        "tubemind",
+        "ytLive",
+        "datosIncreibles"
+      ],
+      "subniches": [
+        "Países y culturas",
+        "Cuerpo humano",
+        "Inventos y objetos raros"
+      ],
+      "templates": [
+        "7 {tema} que parecen mentira",
+        "Lo que no sabías de {tema}",
+        "{tema} que están prohibidos en otros países"
+      ],
+      "live": "Maratón en vivo de 3 a 6 horas, 2 a 4 veces por semana: bloques temáticos de curiosidades con explicación y preguntas del chat, intercalados con rondas de quiz. También estreno de la compilación larga con chat activo. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Investigación con fuentes citadas en la descripción, mapas y gráficos generados por código y texto cinético. Coste medio-alto: verificar cada dato es el trabajo; una lista copiada se nota y se castiga.",
+      "risk": "Riesgo de contenido no auténtico medio-alto. Baja con investigación, selección y explicación propias. Lo que lo hunde: datos copiados de otros canales, compilación de clips ajenos y repetir Shorts en bucle como si fuera un directo.",
+      "liveEvidence": "Datos Increíbles llegó a 204 mil suscriptores y 24,8 M de vistas desde agosto de 2025 (cifras públicas, diciembre de 2026). Descubrimiento sí; las horas llegan con la compilación y el maratón interactivo.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "sabiduria",
+      "name": "Sabiduría práctica y vida en familia",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 4,
+      "difficulty": 1,
+      "cost": 1,
+      "safety": 3,
+      "audience": "Adultos de 30 a 65 en Facebook: comparte lo que le gustaría decirle a su familia.",
+      "format": "Una idea por video contada con historia corta y cierre aplicable. Nada de frases sueltas sobre fondo bonito en serie: eso se marca como repetitivo.",
+      "hook": "«Mi padre me dijo una frase a los 15 años. La entendí a los 40».",
+      "duration": "Reel 40 a 60 segundos; largo 8 a 14 minutos con 3 historias del mismo tema.",
+      "frequency": "Diario en Facebook; largo 2 por semana en YouTube.",
+      "titles": [
+        "La frase de {persona} que entendí tarde",
+        "{Tema}: lo que la vida te enseña a golpes",
+        "Si tienes {edad}, escucha esto"
+      ],
+      "thumbnail": "Rostro mayor o manos trabajando, 3 palabras «LO ENTENDÍ TARDE».",
+      "errors": [
+        "Frases copiadas de internet con la misma plantilla.",
+        "Consejos de pareja o familia presentados como verdad absoluta.",
+        "Tono de sermón sin historia."
+      ],
+      "plan7": "7 historias cortas propias o de familia, con permiso.",
+      "plan14": "La historia más compartida se amplía a largo.",
+      "plan30": "Serie semanal con el mismo día y hora: la audiencia crea cita.",
+      "evidence": "Fe, valores y familia mantienen engagement alto en Facebook; sabiduría práctica aparece entre los formatos que más se comparten en esa audiencia.",
+      "sources": [
+        "vidcola",
+        "autoclip"
+      ],
+      "subniches": [
+        "Consejos de padres y abuelos",
+        "Matrimonio y familia",
+        "Dinero y carácter"
+      ],
+      "templates": [
+        "La frase sobre {tema} que entendí tarde",
+        "{tema}: lo que la vida enseña a golpes",
+        "Si estás pasando por {tema}, escucha esto"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "terror",
+      "name": "Terror narrado original",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 3,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Escucha de noche, a veces para dormir. Fidelidad alta si la voz y el ritmo son buenos.",
+      "format": "Historia original o leyenda recontada con tu guion, ambiente sonoro propio y pausas. Un lugar y una regla clara por historia.",
+      "hook": "«La única regla de esa casa era no abrir la puerta del fondo. La abrí».",
+      "duration": "14 a 25 minutos; corto con el momento clave sin resolver.",
+      "frequency": "3 largos por semana; la calidad de audio manda.",
+      "titles": [
+        "La casa de {lugar}: no abras la puerta del fondo",
+        "{Tema}: historia de terror para escuchar de noche",
+        "Trabajé de noche en {lugar} y esto pasó"
+      ],
+      "thumbnail": "Puerta entreabierta con luz, 3 palabras «NO LA ABRAS».",
+      "errors": [
+        "Leer cuentos de otros autores sin permiso.",
+        "Misma plantilla y mismo final en todas las historias.",
+        "Audio sucio o voz sin pausas."
+      ],
+      "plan7": "3 historias originales de lugares cercanos a tu audiencia.",
+      "plan14": "Serie con el lugar que más comentarios generó.",
+      "plan30": "Directo de lectura o segunda parte pedida por la audiencia.",
+      "evidence": "Historias de terror figuran entre los nichos sin rostro para audiencia hispana; su fuerza es la fidelidad nocturna, no el dato de explosión.",
+      "sources": [
+        "narrayo"
+      ],
+      "subniches": [
+        "Casas y lugares reales",
+        "Trabajos de noche",
+        "Leyendas de pueblo"
+      ],
+      "templates": [
+        "{tema}: no debí abrir esa puerta",
+        "Historia de terror en {tema}",
+        "Trabajé de noche en {tema} y esto pasó"
+      ],
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "quiz-trivia",
+      "name": "Quiz y trivia interactiva en vivo",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 3,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Juega desde el chat y vuelve por el ranking. Descubrimiento rápido si las rondas enganchan.",
+      "format": "Rondas de 20 preguntas con temporizador, opciones, explicación breve tras cada respuesta y ranking del chat. Un tema por hora: geografía, historia, ciencia, ortografía, Biblia, fútbol.",
+      "hook": "Primera pregunta fácil y polémica en 10 segundos, con el ranking visible: la gente se queda a defender su respuesta.",
+      "duration": "Directo de 2 a 4 horas. Video normal de 15 a 60 minutos con 50 a 100 preguntas explicadas.",
+      "frequency": "3 a 5 directos por semana en horario fijo; 2 videos normales semanales.",
+      "titles": [
+        "Quiz en vivo: ¿cuánto sabes de {tema}? Ranking en el chat",
+        "{Número} preguntas de {tema}: casi nadie pasa de la 10",
+        "Trivia de {tema} en vivo: juega y sube en el ranking"
+      ],
+      "thumbnail": "Signo de interrogación grande con bandera o mapa y 2 palabras: «¿LO SABES?».",
+      "errors": [
+        "Preguntas copiadas en masa de internet sin verificar.",
+        "Plantilla idéntica sin explicación: se vuelve intercambiable.",
+        "Usar personajes o franquicias ajenas.",
+        "Encuestas repetitivas solo para forzar interacción."
+      ],
+      "plan7": "7 días: banco inicial de 300 preguntas verificadas en 3 temas y 3 directos de prueba en el mismo horario.",
+      "plan14": "El tema con más chat se queda fijo dos días por semana; añade ranking semanal con nombres.",
+      "plan30": "Liga mensual del chat y compilación de las mejores rondas como video largo.",
+      "evidence": "Super Quiz suma 2,04 M de suscriptores y Dosis de Cultura 1,43 M (cifras públicas, diciembre de 2026): el formato en español ya tiene audiencia grande.",
+      "sources": [
+        "superQuiz",
+        "ytLive"
+      ],
+      "subniches": [
+        "Geografía y banderas",
+        "Historia y ciencia",
+        "Biblia y cultura general",
+        "Fútbol y deportes"
+      ],
+      "templates": [
+        "Quiz de {tema}: ¿cuánto sabes de verdad?",
+        "{tema} en vivo: ranking en el chat",
+        "Solo un genio acierta estas de {tema}"
+      ],
+      "live": "Directo de 2 a 4 horas, 3 a 5 veces por semana, con ranking del chat y lectura de respuestas en voz alta. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Base de preguntas propia y verificada con fuentes; temporizador, puntuación y ranking por script; banderas y mapas con licencia o generados por código. Coste medio al crear el banco, luego casi automático.",
+      "risk": "Riesgo de contenido no auténtico medio. Baja con explicación propia, humor, ranking y participación real del chat.",
+      "liveEvidence": "Es el formato de descubrimiento más fuerte de esta lista: la interacción es el contenido, y eso lo protege del rechazo por producción en masa.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "historias-reflexion",
+      "name": "Historias de reflexión narradas",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 5,
+      "competition": 3,
+      "difficulty": 2,
+      "cost": 1,
+      "safety": 4,
+      "audience": "Escucha historias de vida con moraleja, a menudo de noche o en el trabajo. Comparte mucho en Facebook.",
+      "format": "Historia original con gancho, conflicto, giro y reflexión final con pregunta al público. Un protagonista y una sola lección por video.",
+      "hook": "«La madre que esperó 20 años recibió una llamada que lo cambió todo». Promesa emocional concreta, sin revelar el final.",
+      "duration": "Historia de 20 a 30 minutos. Compilación temática de 1 a 3 horas con comentario nuevo entre historias.",
+      "frequency": "3 historias por semana y una compilación o maratón semanal.",
+      "titles": [
+        "{Personaje} esperó {años} años: historia de reflexión",
+        "La historia de {tema} que te hará pensar",
+        "{Tema}: lo que la vida le enseñó a la mala"
+      ],
+      "thumbnail": "Escena emocional con licencia o ilustrada, 3 palabras: «ESPERÓ 20 AÑOS».",
+      "errors": [
+        "Copiar historias virales cambiando los nombres.",
+        "Clickbait que el video no paga.",
+        "Explotar tragedias sin sensibilidad.",
+        "Repetir el catálogo en bucle sin comentario nuevo."
+      ],
+      "plan7": "7 días: 3 historias originales de temas cercanos (madres, abuelos, trabajo, perdón) y cortos con el giro.",
+      "plan14": "La historia más comentada marca el tema del mes; pide historias a la audiencia y úsalas con permiso.",
+      "plan30": "Maratón semanal con reflexión y pregunta al chat entre historias; serie con nombre propio.",
+      "evidence": "Un Mundo De Historias suma 1,45 M de suscriptores e Historias Sabias 680 mil (cifras públicas, diciembre de 2026).",
+      "sources": [
+        "mundoHistorias",
+        "ytLive"
+      ],
+      "subniches": [
+        "Madres y familia",
+        "Perdón y segundas oportunidades",
+        "Trabajo y sacrificio",
+        "Amor y pérdida"
+      ],
+      "templates": [
+        "La historia de {tema} que nadie esperaba",
+        "{tema}: una lección de vida",
+        "Esperó años por {tema} y esto pasó"
+      ],
+      "live": "Maratón de 3 a 6 horas, 2 a 4 veces por semana: historias nuevas o compilación comentada con reflexión y pregunta al chat entre cada una; estreno de historia larga con conversación. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Guion original escrito para el canal, subtítulos grandes y capítulos por historia. Coste medio-alto por historia; las compilaciones reutilizan catálogo propio con comentario nuevo.",
+      "risk": "Riesgo de contenido no auténtico medio. Baja con guiones, personajes y desenlaces propios. Copiar la historia viral de otro, aunque cambies nombres, es el patrón de rechazo.",
+      "liveEvidence": "Las compilaciones largas y los maratones son su palanca de horas; los cortos con el giro traen suscriptores.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "lofi-pomodoro",
+      "name": "Lofi y pomodoro para estudiar",
+      "platforms": [
+        "YouTube"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 3,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 2,
+      "cost": 2,
+      "safety": 3,
+      "audience": "Estudiantes que dejan el directo puesto horas. Pocos comentarios, muchísimo tiempo de reproducción.",
+      "format": "Sesión de estudio con temporizador pomodoro 25/5, 50/10 o 90/20, lofi original, metas del chat leídas en los descansos y voz breve al inicio y entre bloques.",
+      "hook": "El temporizador ya corriendo y la promesa clara en el título: «Estudia conmigo 4 horas». Aquí el gancho es la utilidad, no la sorpresa.",
+      "duration": "Directo de 4 a 8 horas en horario de estudio. Video normal: sesión de 2 a 4 horas por objetivo (oposiciones, universidad, programar, leer).",
+      "frequency": "Diaria en franja fija: la rutina es el producto.",
+      "titles": [
+        "Estudia conmigo {horas} horas: pomodoro 50/10 y lofi",
+        "Sesión de estudio para {objetivo} con temporizador",
+        "Lofi para concentrarte: {horas} horas sin interrupciones"
+      ],
+      "thumbnail": "Escritorio nocturno ilustrado y texto corto: «ESTUDIA 4H».",
+      "errors": [
+        "Música de terceros sin derechos: reclamo seguro.",
+        "El mismo bucle visual durante semanas.",
+        "Temporizador mudo infinito sin comunidad ni variación."
+      ],
+      "plan7": "7 días: catálogo inicial de beats originales y 3 sesiones en el horario de estudio de tu audiencia.",
+      "plan14": "Metas del chat en los descansos y sesiones por objetivo según lo que pidan.",
+      "plan30": "Calendario fijo de sesiones y renovación semanal de la lista musical.",
+      "evidence": "Lofi Girl, con 15,8 M de suscriptores, es la referencia de escala del formato, no la expectativa (cifra pública, diciembre de 2026).",
+      "sources": [
+        "lofiGirl",
+        "ytLive",
+        "ytAI"
+      ],
+      "subniches": [
+        "Pomodoro para oposiciones",
+        "Estudio nocturno",
+        "Programar y trabajar",
+        "Leer y escribir"
+      ],
+      "templates": [
+        "Estudia conmigo {tema}: pomodoro y lofi",
+        "Sesión de {tema} sin distracciones",
+        "Lofi para {tema}: horas de concentración"
+      ],
+      "live": "Sesión de 4 a 8 horas en horario de estudio, diaria en franja fija. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Beats originales hechos por código o MIDI, o muestras con licencia; ilustración con animación simple (lluvia, reloj, luces) y temporizador por código. Si la música generada con IA es el enfoque principal, márcalo al subir: divulgar no limita ingresos. Coste medio al crear el catálogo, bajo por sesión.",
+      "risk": "Riesgo de contenido no auténtico medio-alto. Baja con música original, sesiones temáticas y chat con metas reales. Sin eso es un bucle intercambiable.",
+      "liveEvidence": "Horas excelentes si la música es original; sin catálogo propio, el riesgo supera al beneficio.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "radio-instrumental",
+      "name": "Radio instrumental original en español",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 3,
+      "demand": 4,
+      "competition": 3,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 3,
+      "audience": "Deja la radio puesta en casa, el negocio o el carro. Bolero, piano y saxofón tienen público fiel en español.",
+      "format": "Programación por franjas: mañana de piano, tarde de bolero instrumental, noche de saxofón y jazz. Locución breve entre bloques, dedicatorias y pedidos del chat.",
+      "hook": "La franja y el ambiente en el título: «Boleros instrumentales para la noche». El que entra sabe exactamente qué va a escuchar.",
+      "duration": "Bloques de 6 a 11 horas. Video normal: sesión de 1 a 3 horas por ambiente (café, lluvia, chimenea, noche romántica).",
+      "frequency": "Diaria por franjas fijas.",
+      "titles": [
+        "{Género} instrumental para {momento}: radio en vivo",
+        "Radio de {género}: pide tu dedicatoria",
+        "{Género} para {ambiente}: sesión larga sin interrupciones"
+      ],
+      "thumbnail": "Café o radio antigua diseñada, 2 palabras: «RADIO BOLERO».",
+      "errors": [
+        "Compilar canciones de terceros aunque tengas permiso: originalidad y derechos son revisiones distintas.",
+        "La misma lista con otra miniatura.",
+        "Sin programación ni interacción: una lista disfrazada de radio."
+      ],
+      "plan7": "7 días: catálogo original mínimo por franja y 3 bloques de prueba con dedicatorias.",
+      "plan14": "Ajusta franjas según la hora de más audiencia y pide pedidos en el chat.",
+      "plan30": "Parrilla semanal fija y sesiones temáticas por ambiente como videos largos.",
+      "evidence": "Existen directos largos de bolero y saxofón instrumental en español; sus suscriptores no quedaron verificados en esta revisión, así que tómalo como formato presente, no probado.",
+      "sources": [
+        "ytLive",
+        "ytAudio",
+        "ytAI"
+      ],
+      "subniches": [
+        "Bolero instrumental",
+        "Piano para la mañana",
+        "Saxofón nocturno",
+        "Jazz de café"
+      ],
+      "templates": [
+        "Radio de {tema} en vivo: pide tu dedicatoria",
+        "{tema} instrumental para la noche",
+        "Sesión de {tema} sin interrupciones"
+      ],
+      "live": "Bloques de 6 a 11 horas por franja, diarios. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Composiciones originales por MIDI o código, o arreglos de dominio público verificados caso por caso; nunca grabaciones famosas ni versiones sin licencia. Escena fija diseñada con animación simple. Si la música de IA es el centro, márcalo al subir. Coste medio-alto al crear el catálogo, bajo al programar.",
+      "risk": "Riesgo medio si la música es original y hay programación con interacción; alto si es compilación ajena, aunque haya permiso.",
+      "liveEvidence": "Horas muy buenas con catálogo original; sin él, no es un atajo, es un reclamo esperando.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "lluvia-naturaleza",
+      "name": "Lluvia y naturaleza con diseño sonoro propio",
+      "platforms": [
+        "YouTube"
+      ],
+      "lang": "Español e inglés",
+      "velocity": 3,
+      "demand": 5,
+      "competition": 5,
+      "difficulty": 1,
+      "cost": 1,
+      "safety": 2,
+      "audience": "Duerme con lluvia de fondo y deja videos de 8 a 10 horas corriendo. Demanda enorme, competencia igual de enorme.",
+      "format": "Ambiente nocturno con mezcla sonora propia por capas y escena temática: lluvia en ventana, techo de zinc, bosque, cascada, mar nocturno. Introducción hablada breve y temporizador.",
+      "hook": "La escena exacta en el título: «Lluvia en la ventana para dormir, 10 horas, pantalla oscura». Se elige por precisión, no por sorpresa.",
+      "duration": "Directo nocturno de 8 a 11 horas. Video normal de 3 a 10 horas por escena, con mezcla distinta en cada episodio.",
+      "frequency": "3 a 7 noches por semana rotando escenas.",
+      "titles": [
+        "Lluvia en {escena} para dormir: {horas} horas, pantalla oscura",
+        "Sonidos de {escena} toda la noche sin anuncios en medio",
+        "{Escena} para descansar: ambiente largo y oscuro"
+      ],
+      "thumbnail": "Ventana con lluvia en oscuro y texto corto: «LLUVIA 10H».",
+      "errors": [
+        "Una imagen y un bucle genérico resubidos cambiando el título: es el patrón exacto de rechazo.",
+        "Sonido descargado sin licencia comprobable.",
+        "Directo de más de 12 horas que no queda archivado."
+      ],
+      "plan7": "7 días: 3 mezclas propias de escenas distintas y 3 noches de directo para medir retención.",
+      "plan14": "La escena con más horas se convierte en serie; documenta cómo mezclas cada una.",
+      "plan30": "Catálogo de escenas con variantes reales de intensidad y fondo; nada de copias con otro nombre.",
+      "evidence": "Lluvia Relajante para Dormir ronda los 860 mil suscriptores con videos de 24 horas de millones de vistas (cifras públicas, diciembre de 2026).",
+      "sources": [
+        "lluviaRelajante",
+        "ytLive",
+        "ytInauthentic2"
+      ],
+      "subniches": [
+        "Lluvia en ventana",
+        "Techo de zinc",
+        "Bosque y cascada",
+        "Mar nocturno"
+      ],
+      "templates": [
+        "Lluvia en {tema} para dormir toda la noche",
+        "Sonidos de {tema}: pantalla oscura",
+        "{tema} para descansar sin interrupciones"
+      ],
+      "live": "Directo nocturno de 8 a 11 horas, 3 a 7 noches por semana rotando escenas. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Grabación propia o sonidos CC0/CC BY con crédito cuando aplique, mezclados por capas en FFmpeg: base, truenos lejanos, viento, gotas, con ecualización e intensidad propias. Imagen oscura diseñada o foto con licencia y movimiento lento. Guarda comprobantes de licencia. Coste bajo-medio; la mezcla original es el trabajo que lo defiende.",
+      "risk": "Riesgo de contenido no auténtico alto. Solo defendible con grabación o mezcla original y variantes reales entre episodios. Licencia clara no basta: YouTube revisa originalidad aparte.",
+      "liveEvidence": "Demanda enorme y horas largas, pero es de los formatos con más rechazos por repetitivo. Entra solo si vas a diseñar el sonido de verdad.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "afirmaciones-dormir",
+      "name": "Afirmaciones y meditación para dormir",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 3,
+      "demand": 4,
+      "competition": 4,
+      "difficulty": 1,
+      "cost": 1,
+      "safety": 3,
+      "audience": "Busca calma antes de dormir y repite la misma sesión varias noches. Fidelidad alta si la voz transmite paz.",
+      "format": "Sesión guiada inicial de 20 a 30 minutos y luego afirmaciones originales con música para dormir, en ciclos que varían tema, velocidad y fondo.",
+      "hook": "El beneficio concreto sin promesas médicas: «Afirmaciones de autoestima mientras duermes». Calma sí, curación no.",
+      "duration": "Directo nocturno de 3 a 8 horas. Video normal de 1 a 3 horas por tema: autoestima, gratitud, descanso, confianza, duelo.",
+      "frequency": "3 a 7 noches por semana, un tema por noche.",
+      "titles": [
+        "Afirmaciones de {tema} mientras duermes: sesión guiada",
+        "Meditación para {tema} antes de dormir",
+        "Duerme en calma: afirmaciones de {tema} toda la noche"
+      ],
+      "thumbnail": "Fondo oscuro sereno y 3 palabras: «DUERME EN CALMA».",
+      "errors": [
+        "Prometer curación, dinero o manifestación garantizada.",
+        "Repetición literal del mismo guion en decenas de videos casi idénticos.",
+        "Subliminales silenciosos como propuesta principal."
+      ],
+      "plan7": "7 días: 3 temas con guion propio y sesiones nocturnas para medir qué tema retiene.",
+      "plan14": "El tema ganador se amplía con variantes reales de guion y fondo.",
+      "plan30": "Calendario semanal por tema y compilación de fin de semana con introducción nueva.",
+      "evidence": "Existen sesiones de 8 horas de afirmaciones en español; sus suscriptores no quedaron verificados en esta revisión. Formato presente, no probado.",
+      "sources": [
+        "ytLive",
+        "ytInauthentic2"
+      ],
+      "subniches": [
+        "Autoestima",
+        "Gratitud y descanso",
+        "Confianza",
+        "Duelo y soltar"
+      ],
+      "templates": [
+        "Afirmaciones de {tema} mientras duermes",
+        "Meditación guiada para {tema}",
+        "Duerme en calma con {tema}"
+      ],
+      "live": "Sesión nocturna de 3 a 8 horas, 3 a 7 noches por semana por tema. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Afirmaciones originales por tema, voz cálida con derechos comerciales, respiración guiada y música propia o de la Audio Library. Coste bajo-medio por tema. No subas decenas de copias casi idénticas del mismo guion.",
+      "risk": "Riesgo de contenido no auténtico medio-alto. Preséntalo como relajación y bienestar, nunca como tratamiento. La variación real de guion y tema es lo que lo sostiene.",
+      "liveEvidence": "Demanda alta de sueño y calma, con el mismo aviso que lluvia: sin variación real, se vuelve repetitivo.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "cuenta-regresiva",
+      "name": "Cuenta regresiva y eventos de temporada",
+      "platforms": [
+        "YouTube",
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 2,
+      "demand": 3,
+      "competition": 3,
+      "difficulty": 1,
+      "cost": 1,
+      "safety": 2,
+      "audience": "Entra por la fecha: Año Nuevo, Navidad, Semana Santa, inicio de clases o un examen. Pico corto, no rutina.",
+      "format": "Directo de evento con cuenta regresiva, música original o con licencia, datos, mensajes y saludos del chat por país. Apoyo estacional, nunca el núcleo del canal.",
+      "hook": "La fecha y la hora exactas en el título; la gente llega buscando el momento, no el canal.",
+      "duration": "Directo de 2 a 8 horas según el evento. Video normal: temporizador o ambiente de temporada de 1 a 3 horas con contenido añadido.",
+      "frequency": "Estacional: solo alrededor de la fecha.",
+      "titles": [
+        "Cuenta regresiva de {evento} en vivo: música y saludos",
+        "Faltan horas para {evento}: directo con el chat",
+        "{Evento} en vivo: cuenta regresiva y mensajes"
+      ],
+      "thumbnail": "Reloj festivo diseñado con la fecha en grande.",
+      "errors": [
+        "Reloj mudo sin ningún contenido alrededor.",
+        "Música famosa sin licencia en el momento de más tráfico.",
+        "Depender de esto todo el año: fuera de temporada no retiene."
+      ],
+      "plan7": "7 días antes del evento: temporizador diseñado, bloques de contenido y anuncio en tus otros videos.",
+      "plan14": "Directo del evento con saludos por país y bloques de datos, oración o quiz según tu nicho.",
+      "plan30": "El video queda como archivo del evento y la audiencia se deriva a tu contenido principal.",
+      "evidence": "Formato estacional común; sin canal de referencia verificado en esta revisión. No lo tomes como nicho probado.",
+      "sources": [
+        "ytLive",
+        "ytInauthentic2"
+      ],
+      "subniches": [
+        "Año Nuevo y Navidad",
+        "Semana Santa",
+        "Inicio de clases y exámenes",
+        "Cumpleaños del canal"
+      ],
+      "templates": [
+        "Cuenta regresiva de {tema} en vivo",
+        "{tema}: directo con saludos del chat",
+        "Falta poco para {tema}"
+      ],
+      "live": "Directo de evento de 2 a 8 horas. Sesión pública de menos de 12 horas, terminarla y verificar que quedó como video público: un directo de más de 12 horas puede no archivarse y las horas de un live sin convertir no cuentan para monetizar. Nada de directo continuo 24/7 como estrategia de horas.",
+      "production": "Sin generador de video: guion propio, voz TTS con derechos comerciales (Google Neural2/Chirp o Amazon Polly Neural; evita voces gratuitas sin uso comercial), imágenes y video de Pexels, Pixabay, Coverr o Mixkit Free guardando cada licencia, música de la YouTube Audio Library y montaje con FFmpeg. El directo se pre-codifica una vez y se emite con FFmpeg por RTMPS. Temporizador por código con diseño propio y bloques de contenido entre horas: datos, oraciones, quiz o música original. Coste bajo.",
+      "risk": "Riesgo alto si es solo un temporizador; medio con bloques de contenido e interacción. Úsalo como apoyo de temporada, no como estrategia de horas.",
+      "liveEvidence": "Sirve para captar el pico de la fecha y mover esa audiencia a tu nicho principal.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "facebook-recap-analitico",
+      "name": "Facebook: recap analítico de K-drama con comentario propio",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 4,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 2,
+      "audience": "Fans de dramas coreanos y series que quieren entender el giro, la cultura y los tropos, no solo ver la escena otra vez.",
+      "format": "Tesis propia, contexto mínimo, tres momentos clave con clips breves y selectivos, análisis de motivaciones, cultura y tropos, y predicción o pregunta al público. El comentario es el contenido principal, no un sustituto del episodio. Meta reconoce como mejora significativa que el creador sea el foco y aporte información nueva, análisis, comentario o crítica usando material de terceros de forma selectiva.",
+      "hook": "Gancho 0–5 segundos con tu tesis o pregunta, no con «parte 7»: «Ella no lo rechazó por orgullo: fue esta cláusula».",
+      "duration": "Reel gancho de 60 a 90 segundos más video de 5 a 10 minutos en Facebook; en YouTube, 8 a 15 minutos.",
+      "frequency": "3 a 7 por semana: calidad y variación antes que volumen. La plantilla intercambiable en masa aumenta el riesgo.",
+      "titles": [
+        "Ella no lo rechazó por orgullo: fue esta cláusula | Análisis",
+        "El giro de {serie} explicado: lo que casi nadie vio",
+        "Por qué {personaje} hizo eso: análisis sin spoilers completos"
+      ],
+      "thumbnail": "Gráfico propio con la pregunta, sin imitar el póster oficial como si fueras canal autorizado.",
+      "errors": [
+        "Narrar linealmente todo el episodio para sustituir verlo.",
+        "Escenas completas y diálogos largos.",
+        "Plantilla intercambiable cambiando solo la serie.",
+        "Decir «fair use» o «sin intención de infringir» como escudo: no protege nada.",
+        "Narrar lo que ya se ve sin analizar: Meta lo cuenta como no original."
+      ],
+      "plan7": "3 recaps analíticos de una sola serie con tesis distinta en cada uno y Reel gancho por cada largo.",
+      "plan14": "Revisa reclamos y recomendación en el panel antes de escalar; el análisis con más comentarios marca la línea editorial.",
+      "plan30": "Serie de análisis con nombre propio y, en paralelo, primera historia original para no depender de obra ajena.",
+      "evidence": "Recaps narrados en español con miles de reacciones existen, con dispersión enorme. Meta reconoce análisis e información nueva como mejora significativa, pero eso no elimina el reclamo del titular.",
+      "sources": [
+        "metaOriginal",
+        "metaUnoriginal",
+        "rightsManager",
+        "ytReused"
+      ],
+      "subniches": [
+        "Análisis de giros y cláusulas",
+        "Tropos del K-drama explicados",
+        "Cultura coreana detrás de la escena",
+        "Predicciones y teorías"
+      ],
+      "templates": [
+        "{tema} no fue por orgullo: fue esto | Análisis",
+        "El giro de {tema} que casi nadie vio",
+        "Por qué {tema} hizo eso, explicado"
+      ],
+      "verdict": "Defendible con riesgo asumido, no seguro. Editar dramas ajenos no los vuelve seguros sin problema de copyright, aunque no monetices ese contenido.",
+      "production": "Receta defendible casi sin generador: guion original con tesis y función de cada clip, nunca traducción literal del diálogo ni resumen mecánico escena por escena. TTS con derechos comerciales por secciones y subtítulos sincronizados grandes en vertical. FFmpeg corta fragmentos breves y necesarios; el recorte es por composición editorial, nunca como evasión. Gráficos propios con HTML/CSS o FFmpeg: mapa de relaciones, línea temporal, comparaciones. Música licenciada u original y audio original solo donde comentas, reducido. Título y portada prometen el análisis, no acceso gratuito al episodio. Guarda guion, fuentes, licencias y registro editorial para disputas. Revisa Estado de la cuenta, recomendaciones y monetización antes de escalar.",
+      "risk": "Riesgo declarado medio-alto. Copyright/Rights Manager: puede ocultar o bloquear, bloquear por territorio, reclamar las ganancias de la porción coincidente, añadir enlace de propiedad o retirar; infractor repetido puede terminar con la página deshabilitada. Originalidad de Meta: medio; baja si el análisis manda, pero narrar lo visible, recortar, bordes, marca de agua, subtítulos o traducción, velocidad, intro/outro y dar crédito no bastan, y tener licencia tampoco convierte la publicación en original. Ediciones menores = contenido no original: menor distribución, posible exclusión de recomendaciones y penalización típica de unos 90 días sin monetización. Activo contaminado: seguidores que llegaron por la obra ajena pueden no quedarse al pivotar.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "facebook-reaccion-comentario",
+      "name": "Facebook: reacción y comentario con creador en pantalla",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 3,
+      "difficulty": 2,
+      "cost": 2,
+      "safety": 3,
+      "audience": "Busca compañía y criterio: ver la escena con alguien que la comenta con humor y perspectiva propia.",
+      "format": "Creador en pantalla como foco, fragmentos selectivos y comentario continuo con perspectiva, humor y criterio propios. La edición mantiene el comentario como centro, no la escena corriendo sola.",
+      "hook": "Tu reacción al giro en el primer segundo, con la pregunta que vas a responder durante el video.",
+      "duration": "Reel de 60 a 90 segundos; largo de 8 a 15 minutos.",
+      "frequency": "3 a 5 por semana.",
+      "titles": [
+        "Reacciono al giro que nadie vio venir | Sin spoilers completos",
+        "Vi {escena} y tengo que decir esto",
+        "Comentando {serie}: el momento que lo cambió todo"
+      ],
+      "thumbnail": "Creador propio más pregunta, no póster ajeno.",
+      "errors": [
+        "Mirar y reaccionar solo con gestos: Meta lo cuenta como no original.",
+        "Frases genéricas que sirven para cualquier escena.",
+        "Dejar correr la escena completa mientras miras."
+      ],
+      "plan7": "3 reacciones con guion de puntos: cada clip sostiene un punto tuyo, no al revés.",
+      "plan14": "El formato de comentario que más retiene se vuelve sección fija con nombre.",
+      "plan30": "Mezcla reacción con análisis y una historia original semanal para construir activo propio.",
+      "evidence": "Meta y YouTube listan la reacción hablando sobre el original como potencialmente monetizable cuando el comentario es el valor principal.",
+      "sources": [
+        "metaOriginal",
+        "ytReused",
+        "rightsManager"
+      ],
+      "subniches": [
+        "Reacción a giros de K-drama",
+        "Comentario de cultura y tropos",
+        "Humor con criterio propio"
+      ],
+      "templates": [
+        "Reacciono a {tema}: el giro que nadie vio",
+        "Vi {tema} y esto no cuadra",
+        "Comentando {tema} sin spoilers completos"
+      ],
+      "verdict": "Defendible y mejor activo que el clip suelto, porque la audiencia se queda por el creador. Aun así puede haber reclamo del titular.",
+      "production": "Guion de puntos, grabación o avatar propio declarado, clips breves para sostener cada punto, gráficos y subtítulos con FFmpeg y TTS solo si hace falta, con derechos comerciales. Música licenciada. Coste medio; el trabajo es el comentario, no el montaje.",
+      "risk": "Riesgo declarado medio. Copyright/Rights Manager: bloqueo, reclamo de ganancias o retirada siguen posibles según cuánto material uses. Originalidad de Meta: bajo-medio si el comentario manda; mirar y reaccionar sin aportar es edición menor y cuenta como no original, con menor distribución y posible pausa de monetización de unos 90 días. Activo: más limpio que el clip suelto porque el foco eres tú.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "facebook-escenas-subtituladas",
+      "name": "Facebook: escenas subtituladas y capítulos recortados — NO usar",
+      "platforms": [
+        "Facebook"
+      ],
+      "lang": "Español",
+      "velocity": 5,
+      "demand": 5,
+      "competition": 5,
+      "difficulty": 1,
+      "cost": 1,
+      "safety": 1,
+      "audience": "Llega rápido por la obra ajena, no por tu página. Esos seguidores no equivalen a comunidad activa ni a activo limpio.",
+      "format": "Escena o capítulo de terceros recortado en partes, con subtítulos o traducción propios, bordes y título grande. Es el formato que se ve en el mercado y el patrón que Meta sanciona: subtitular, recortar, espejar, acelerar, poner bordes y marca de agua son edición menor, no transformación.",
+      "hook": "No recomendado. El gancho funciona a corto plazo y la página paga el historial después.",
+      "duration": "60 a 180 segundos por parte en el mercado. No recomendado como estrategia.",
+      "frequency": "La que se observa en el mercado es diaria. No recomendada.",
+      "titles": [
+        "No recomendado"
+      ],
+      "thumbnail": "No imitar póster ni marca de plataforma. La marca de agua visible es parte del patrón sancionado.",
+      "errors": [
+        "Es el error en sí: duplicar con edición menor.",
+        "Publicar la obra ajena por partes.",
+        "Creer que subtítulos, traducción o dar crédito lo vuelve seguro.",
+        "Creer que no monetizar ese contenido elimina el riesgo: alcance, recomendación y elegibilidad futura se afectan igual."
+      ],
+      "plan7": "No hay plan de lanzamiento: si ya publicas así, empieza la transición a contenido propio desde hoy.",
+      "plan14": "Reduce el material de terceros e introduce historias narradas propias (voz e imágenes, sin escenas actuadas) o recap analítico del mismo interés.",
+      "plan30": "Volumen significativo de contenido original antes de pensar en monetización o apelaciones.",
+      "evidence": "Páginas con clips así obtienen reacciones a corto plazo, pero en la red de 9 páginas de dramas observada en diciembre de 2026, con 350.020 seguidores sumados según el vendedor, ninguna estaba monetizada. Seguidores acumulados no equivalen a comunidad activa.",
+      "sources": [
+        "metaUnoriginal",
+        "metaLimited",
+        "metaOriginal",
+        "fbMercado"
+      ],
+      "subniches": [
+        "No aplicar: ver historias narradas propias y recap analítico"
+      ],
+      "templates": [
+        "No recomendado: usa historias narradas propias o recap analítico"
+      ],
+      "verdict": "NO usar como estrategia. Crece rápido y deja la página no recomendable, sin monetización y con riesgo de retirada o deshabilitación por infractor repetido.",
+      "production": "No se ofrece receta de evasión. Ninguna edición menor —recortar, unir clips, bordes, marca de agua, título, música de fondo, velocidad, subtítulos o traducción, intro/outro, espejar— convierte la obra ajena en contenido original según Meta.",
+      "risk": "Riesgo declarado muy alto en los tres frentes. Copyright/Rights Manager: bloqueo por territorio, reclamo de ganancias, retirada e infractor repetido que puede deshabilitar cuenta o página. Originalidad de Meta: duplicar o editar menor es contenido no original; menor distribución en Feed y Reels, exclusión de recomendaciones y, si la página publica principalmente eso, no recomendable y sin monetización, con penalización típica de unos 90 días extensible por reincidencia. Activo contaminado: el historial no se borra al pivotar y la audiencia de la obra ajena puede no transferirse.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "facebook-compilacion-narrativa",
+      "name": "Facebook: compilación solo con tesis analítica fuerte",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español",
+      "velocity": 4,
+      "demand": 4,
+      "competition": 4,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 2,
+      "audience": "Le gustan los momentos fuertes ordenados con sentido: venganzas, confesiones y regresos triunfales comparados y explicados.",
+      "format": "Selección temática solo si hay tesis, narrativa e información nueva que conecte los fragmentos y el creador sea el foco. Sin tesis, es compilación básica: Meta la cuenta como cambio menor y YouTube no la monetiza.",
+      "hook": "La tesis en la primera frase: «3 regresos triunfales y qué los hace funcionar», no el primer clip suelto.",
+      "duration": "Reel de 60 a 90 segundos; largo de 8 a 12 minutos.",
+      "frequency": "1 a 3 por semana máximo, sin plantilla en masa ni decenas de variantes iguales.",
+      "titles": [
+        "3 regresos triunfales y qué los hace funcionar | Análisis",
+        "{Número} confesiones de K-drama y el patrón que repiten",
+        "Venganzas de {tema}: cuál está mejor construida y por qué"
+      ],
+      "thumbnail": "Collage gráfico propio con número y tesis, sin pósters oficiales.",
+      "errors": [
+        "Unir clips sin narrativa propia.",
+        "Recopilación con solo orden y fundidos.",
+        "Decenas de variantes iguales con la misma plantilla.",
+        "Multiplicar titulares sin necesidad: cada clip suma un posible reclamo."
+      ],
+      "plan7": "Una compilación con tesis escrita antes de elegir clips: cada fragmento prueba un punto.",
+      "plan14": "Si el panel marca reclamos o baja la recomendación, reduce frecuencia y sube el peso del análisis.",
+      "plan30": "Sección fija de análisis comparado, alternada con contenido original.",
+      "evidence": "Meta: compilaciones básicas sin narrativa propia son cambio menor. YouTube: clips compilados con narrativa escasa no monetizan.",
+      "sources": [
+        "metaOriginal",
+        "metaUnoriginal",
+        "ytReused"
+      ],
+      "subniches": [
+        "Regresos triunfales comparados",
+        "Confesiones y venganzas",
+        "Tropos repetidos explicados"
+      ],
+      "templates": [
+        "3 {tema} y qué los hace funcionar | Análisis",
+        "El patrón detrás de {tema}, explicado",
+        "{tema}: cuál está mejor construido y por qué"
+      ],
+      "verdict": "Solo con tesis analítica fuerte; si no, no. La compilación sin narrativa es de los patrones más sancionados.",
+      "production": "Tesis editorial y guion que compare y explique, clips breves por punto cortados con FFmpeg, gráficos propios, TTS con derechos comerciales, música licenciada, conclusiones y pregunta al público. Guarda guion y fuentes para disputas. Coste medio.",
+      "risk": "Riesgo declarado alto sin tesis, medio con narrativa propia que manda. Copyright/Rights Manager: alto por multiplicar titulares; cada fragmento puede bloquear, reclamar ganancias o retirarse. Originalidad de Meta: compilación básica = no original, menor distribución y posible pausa de monetización de unos 90 días. Activo: la tesis propia retiene mejor que el clip suelto, pero el historial de terceros pesa al pivotar.",
+      "fecha_investigacion": "2026-12-23"
+    },
+    {
+      "id": "facebook-transicion-propio",
+      "name": "Facebook: transición a contenido propio desde el día uno",
+      "platforms": [
+        "Facebook",
+        "YouTube"
+      ],
+      "lang": "Español",
+      "velocity": 3,
+      "demand": 4,
+      "competition": 2,
+      "difficulty": 3,
+      "cost": 2,
+      "safety": 4,
+      "audience": "La que ya tienes por terceros, a la que hay que pasarle la promesa nueva sin cambiar de nicho de golpe: mismo interés, contenido tuyo.",
+      "format": "Puente editorial: análisis de tropos, historias originales de romance y drama narradas con voz e imágenes (sin escenas actuadas ni generador), cultura coreana y recomendaciones comentadas, reduciendo progresivamente el material de terceros. Se planifica desde el día uno, no cuando llega la sanción.",
+      "hook": "Nueva historia original cada noche, anunciada como serie propia con la misma emoción que traía a la audiencia.",
+      "duration": "Reels diarios propios más 2 a 3 largos por semana.",
+      "frequency": "Transición de 4 a 12 semanas según respuesta de la audiencia.",
+      "titles": [
+        "Nueva historia original cada noche | Parte 1",
+        "{Historia propia}: historia narrada original, parte {número}",
+        "Del drama que amas a esta historia nueva, creada para ti"
+      ],
+      "thumbnail": "Identidad propia consistente, sin pósters ni marcas ajenas.",
+      "errors": [
+        "Cambiar de nicho de golpe y perder a la audiencia.",
+        "Borrar todo en masa para «reiniciar»: Meta dice que no acelera la restauración.",
+        "Prometer monetización a un comprador o valorar la página solo por seguidores.",
+        "Pedir monetización sin revisar tema principal, videos más vistos y recientes."
+      ],
+      "plan7": "Revisa reclamos, restricciones, recomendación y monetización en el panel. Introduce contenido propio del mismo interés sin cambiar la promesa de golpe.",
+      "plan14": "Retira o privatiza material claramente infractor o reclamado, con criterio, sin borrado masivo. Sube el porcentaje de original cada semana.",
+      "plan30": "Publica volumen significativo de contenido original antes de apelar una marca de originalidad o pedir monetización.",
+      "evidence": "Meta recomienda acumular contenido original o mejorado antes de apelar y no borrar en masa. En la red de páginas en venta se observaron seguidores sin alcance activo: el número no es el activo.",
+      "sources": [
+        "metaLimited",
+        "metaOriginal",
+        "fbMercado"
+      ],
+      "subniches": [
+        "Historias narradas propias como puente",
+        "Análisis de tropos",
+        "Historias originales de romance",
+        "Cultura coreana comentada"
+      ],
+      "templates": [
+        "Nueva historia original de {tema} | Parte 1",
+        "{tema}: historia creada para esta página",
+        "Sigue la serie original de {tema} cada noche"
+      ],
+      "verdict": "Obligatoria si la página nació con terceros. El coste real no es producir: es la audiencia que no se transfiere.",
+      "production": "Contenido propio o licenciado en la nueva etapa: guion original, TTS con derechos comerciales, subtítulos, gráficos propios y montaje con FFmpeg, casi sin generador de video. Registro de reclamos y restricciones del panel semana a semana. Coste medio.",
+      "risk": "Riesgo declarado: el historial pesa hasta acumular original y resolver marcas. Copyright/Rights Manager: los reclamos previos no desaparecen por pivotar. Originalidad de Meta: la marca de no original se levanta con volumen significativo de original y apelación, no borrando en masa; la penalización típica es de unos 90 días sin monetización. Activo contaminado: parte de los seguidores no se quedará, y eso hay que contarlo desde el día uno.",
+      "fecha_investigacion": "2026-12-23"
+    }
+  ],
+  "sources": {
+    "yt": {
+      "label": "YouTube: requisitos oficiales del Programa de Socios",
+      "url": "https://support.google.com/youtube/answer/72851?hl=en&ref_topic=9153642&sjid=8528410296084251834-EU"
+    },
+    "ytInauthentic": {
+      "label": "YouTube: contenido no auténtico y reutilizado (jul. 2025)",
+      "url": "https://support.google.com/youtube/thread/356734251?hl=en&msgid=426518310"
+    },
+    "fb": {
+      "label": "Facebook Content Monetization: resumen con fuentes de Meta",
+      "url": "https://www.whattoupload.com/blog/facebook-reels-monetization"
+    },
+    "fb2": {
+      "label": "Requisitos de monetización de Facebook, con fuentes primarias",
+      "url": "https://tallyterms.com/blog/facebook-content-monetization-requirements"
+    },
+    "vicut": {
+      "label": "Estudio de 3.187 canales jóvenes en inglés (nov. 2026)",
+      "url": "https://vicut.io/blog/faceless-youtube-channel-ideas"
+    },
+    "returbe": {
+      "label": "Nichos sin rostro que despegaron, oct.–dic. 2026",
+      "url": "https://returbe.com/blog/best-faceless-youtube-niches-2026"
+    },
+    "tubemind": {
+      "label": "Informe de nichos y videos atípicos (oct. 2026)",
+      "url": "https://tubemind.io/report"
+    },
+    "elftuber": {
+      "label": "Temas en español con videos atípicos, 14–21 dic. 2026",
+      "url": "https://elftuber.com/guias/nichos-rentables-youtube/"
+    },
+    "narrayo": {
+      "label": "Nichos sin mostrar la cara para audiencia hispana",
+      "url": "https://narrayo.com/es/nichos"
+    },
+    "glock": {
+      "label": "Canales sin rostro que despegaron (nov. 2026)",
+      "url": "https://www.glockmedia.com/Glock-Media-Blog/faceless-youtube-niches-breaking-out-november-2026"
+    },
+    "vidcola": {
+      "label": "Nichos de Facebook que crecen en 2026",
+      "url": "https://www.vidcola.com/blog/facebook-niche-ideas-2026"
+    },
+    "autoclip": {
+      "label": "Cómo crecer una página de clips en Facebook (dic. 2026)",
+      "url": "https://autoclip.dev/blog/how-to-grow-facebook-clips-channel"
+    },
+    "yt2027": {
+      "label": "YouTube: nuevos umbrales desde el 1 de febrero de 2027 (oficial)",
+      "url": "https://support.google.com/youtube/answer/12843009"
+    },
+    "ytLive": {
+      "label": "YouTube: archivo de directos y límite de 12 horas (oficial)",
+      "url": "https://support.google.com/youtube/answer/6247592"
+    },
+    "ytInauthentic2": {
+      "label": "YouTube: contenido no auténtico y reutilizado (oficial)",
+      "url": "https://support.google.com/youtube/answer/1311392"
+    },
+    "ytAI": {
+      "label": "YouTube: divulgación de contenido generado o alterado con IA (oficial)",
+      "url": "https://support.google.com/youtube/answer/14328491"
+    },
+    "ytAudio": {
+      "label": "YouTube Audio Library: música y efectos seguros (oficial)",
+      "url": "https://support.google.com/youtube/answer/3376882"
+    },
+    "pexels": {
+      "label": "Pexels: licencia de fotos y videos",
+      "url": "https://www.pexels.com/license"
+    },
+    "pixabay": {
+      "label": "Pixabay: resumen de licencia",
+      "url": "https://pixabay.com/service/license-summary/"
+    },
+    "oracionesAmor": {
+      "label": "Oraciones amor a Jesús: 1,62 M de suscriptores (22 dic. 2026)",
+      "url": "https://vidiq.com/es/youtube-stats/channel/@oracionesamorajesus/"
+    },
+    "bibliaDios": {
+      "label": "Biblia de Dios: 431 mil suscriptores (18 dic. 2026)",
+      "url": "https://www.nexlev.io/youtube-stats/@bibliadedios"
+    },
+    "superQuiz": {
+      "label": "Super Quiz: 2,04 M de suscriptores (16 dic. 2026)",
+      "url": "https://vidiq.com/es/youtube-stats/channel/@super_quiz_/"
+    },
+    "mundoHistorias": {
+      "label": "Un Mundo De Historias: 1,45 M de suscriptores (15 dic. 2026)",
+      "url": "https://vidiq.com/youtube-stats/channel/@un.mundo.de.historias/"
+    },
+    "lofiGirl": {
+      "label": "Lofi Girl: 15,8 M de suscriptores, referencia de escala (18 dic. 2026)",
+      "url": "https://vidiq.com/youtube-stats/channel/@lofigirl/"
+    },
+    "lluviaRelajante": {
+      "label": "Lluvia Relajante para Dormir: unos 860 mil suscriptores (dic. 2026)",
+      "url": "https://vidiq.com/es/youtube-stats/channel/@lluvia369/"
+    },
+    "metaOriginal": {
+      "label": "Meta: recompensar a creadores originales en Facebook (oficial, mar. 2026)",
+      "url": "https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/"
+    },
+    "metaUnoriginal": {
+      "label": "Meta: combatir el contenido no original (oficial, jul. 2025)",
+      "url": "https://creators.facebook.com/blog/combating-unoriginal-content"
+    },
+    "metaLimited": {
+      "label": "Meta: originalidad limitada y penalización de 90 días (oficial)",
+      "url": "https://www.facebook.com/business/help/3382366608650437"
+    },
+    "rightsManager": {
+      "label": "Meta: Rights Manager, reclamos y bloqueos (oficial)",
+      "url": "https://www.facebook.com/business/help/2015218438745640"
+    },
+    "ytReused": {
+      "label": "YouTube: contenido reutilizado (oficial)",
+      "url": "https://support.google.com/youtube/answer/1311392"
+    },
+    "fbMercado": {
+      "label": "Red de páginas de dramas en venta, ninguna monetizada (dic. 2026, cifras del vendedor)",
+      "url": "https://forobeta.com/temas/vendo-paginas-de-faceboock.1113137/#post-10395079"
+    },
+    "datosIncreibles": {
+      "label": "Datos Increíbles: 204 mil suscriptores y 24,8 M de vistas (dic. 2026)",
+      "url": "https://open.subsub.io/channels/datos_increibles-q4y/view/about"
+    }
+  }
+}
