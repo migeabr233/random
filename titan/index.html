@@ -470,7 +470,10 @@ details.loteria-compacta>summary{grid-template-columns:minmax(0,1fr) auto 18px}
   <!-- RENDIMIENTO -->
   <section class="panel" id="panel-rendimiento" aria-labelledby="t-rendimiento">
     <h2 id="t-rendimiento">Rendimiento</h2>
-    <div class="tarjeta" id="graficos-modelos" aria-label="Gráficos de modelos contra el azar"></div>
+    <details class="tarjeta colapsable" open>
+      <summary>Gráficos · modelos contra el azar</summary>
+      <div id="graficos-modelos" aria-label="Gráficos de modelos contra el azar" style="margin-top:12px"></div>
+    </details>
     <details class="tarjeta loteria-compacta" id="rendimiento-nacional" open>
       <summary aria-label="Lotería Nacional, ver rendimiento">
         <span><span class="loteria-resumen-nombre">Lotería Nacional</span>
@@ -882,7 +885,7 @@ if(aud){
         '<div class="graf-valor">'+fmt(f.valor)+'<small>'+(esAzar?"azar":veces(f.valor/azar))+'</small></div></div>';
     }).join("");
   }
-  let html='<div class="graf-cab"><div><h3>Gráficos · modelos contra el azar</h3>' +
+  let html='<div class="graf-cab"><div>' +
     '<p class="nota">Como comparar IAs: el mejor arriba, barra más larga = mejor.</p></div>' +
     '<span class="graf-leyenda">×1,0 = azar</span></div>';
 

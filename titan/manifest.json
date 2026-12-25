@@ -1,10 +1,10 @@
 {
-  "html_version_code": 4,
+  "html_version_code": 5,
   "html_url": "https://raw.githubusercontent.com/migeabr233/random/main/titan/index.html",
-  "html_sha256": "b4aa3ccc673fb8895e031d55bb4a5aed05789067a185ee87ad72c79dc785f009",
+  "html_sha256": "58100c9e27e5aa8c2268e89ab8662db23fdb5b3bba0e9fc7435199d593762dd7",
   "apk_version_code": 1,
   "apk_version_name": "1.0",
   "apk_url": "https://raw.githubusercontent.com/migeabr233/random/main/titan/titan.apk",
-  "notas": "Parche responsive, re-descarga forzada",
+  "notas": "Grafico de modelos minimizable",
   "apk_sha256": "2c80acb7a033e7492dd4771a0b40b408c0ee028db9f341fd5402c87eff8bde60"
 }
